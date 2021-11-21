@@ -9,9 +9,10 @@ Its an interesting color guessing game in which u will be provided with RGB code
 4. When player wins color change effect is there.
 
 ## Button
-1. Next Colors
-2. Easy and Hard
-3. Play Again
+1. Next Colors : This button lets player to choose different set of rounds of colors.
+2. Easy : Easy button switches no. of cards from 6 -> 3.
+3. Hard : Hard button switches no. of cards from 3 -> 6.
+4. Play Again : After Win player does not need to reload page Play again restart the application from the initial page.
 ## Methodology Flow Chart
 
 ## I/O Screenshots
